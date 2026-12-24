@@ -4,7 +4,7 @@
 
 Documentación del diseño alternativo de Fractional Consulting Group como marca de tokenización de activos del mundo real (RWA). Fecha de base: 24 de diciembre de 2026 (America/Buenos_Aires).
 
-Esta documentación describe un diseño. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 aparece solo como **escenario hipotético**.
+Esta documentación describe un diseño. No es una oferta, ni una inscripción, ni una autorización. Esta documentación no publica un número de registro PSAV.
 
 ## Contenido
 
@@ -14,7 +14,7 @@ Esta documentación describe un diseño. No es una oferta, ni una inscripción, 
 4. [Custodia optativa](custodia-optativa.md) — sección nueva: custodia de terceros solo si se pide, o billetera privada.
 5. [Brisas de Mar Azul](brisas-de-mar-azul.md) — primer producto, según la ficha del sitio original.
 6. [Finca María Cristina](finca-maria-cristina.md) — predio de la ruta 215 en el Partido de Brandsen.
-7. [Escenario hipotético PSAV categoría 4](escenario-psav-categoria-4.md) — marcado como hipotético, sin número de registro.
+7. [Categoría 4 PSAV](psav-categoria-4.md) — alcance de la categoría 4, sin número de registro.
 8. [Implementación](implementacion.md) — una sola red, Ethereum; registro de transacciones en Ethereum; mitigación de gas; Kiro para escribir y gestionar el código de los contratos.
 
 ## Variantes del diseño

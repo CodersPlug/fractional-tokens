@@ -31,7 +31,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
     <div><strong>Fractional · documentación</strong></div>
     <div class="langs"><a href="../index.html">Bilingual index</a> · <a href="../es/implementacion.html">Castellano</a> · <a href="../index.html">Sitio / Site</a></div>
   </header>
-  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="hypothetical-psav-category-4.html">Hypothetical PSAV category 4 scenario</a></div><div><a href="implementation.html">Implementation</a></div></nav>
+  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="psav-category-4.html">PSAV category 4</a></div><div><a href="implementation.html">Implementation</a></div></nav>
   <main><h1>Implementation</h1>
 <p><strong>Language:</strong> <a href="implementation.html">English</a> · <a href="../es/implementacion.html">Castellano</a> · <a href="README.html">Home</a> · <a href="../README.html">Bilingual index</a></p>
 <p><strong>Date:</strong> 24 December 2026 (America/Buenos_Aires).<br />
@@ -59,7 +59,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <p>Avalanche is not part of this design’s working network.</p>
 <h2>Transaction records on Ethereum</h2>
 <p>The canonical record of a transfer is the transaction included in an Ethereum block. The public explorer for that network shows the hash, the block, the sender, the recipient, and the result. That entry is the transaction record.</p>
-<p>If the instrument falls under Título XXII, the offering document declares the network. Capítulo III, article 16, requires a category 4 PSAV to declare the networks used for custody and the operating addresses, and to publish a proof of reserves. In this design that network is Ethereum. Fractional’s PSAV registration remains a <strong>hypothetical scenario</strong>: it was not verified, it is not attributed as fact to Fractional Consulting Group S.R.L., and there is no registry number. See <a href="hypothetical-psav-category-4.html">hypothetical PSAV category 4 scenario</a>.</p>
+<p>If the instrument falls under Título XXII, the offering document declares the network. Capítulo III, article 16, requires a category 4 PSAV to declare the networks used for custody and the operating addresses, and to publish a proof of reserves. In this design that network is Ethereum. This documentation does not publish a PSAV registry number. See <a href="psav-category-4.html">PSAV category 4</a>.</p>
 <p>If the holder requests third-party custody, the custodied address is on Ethereum. If the holder takes the token to a private wallet, the balance remains on the Ethereum contract. See <a href="optional-custody.html">optional custody</a>.</p>
 <h2>Why Ethereum gas can rise</h2>
 <p>ethereum.org describes gas as the unit that measures the computational work of a transaction. The fee is gas used multiplied by the price per unit. That price has two parts: the base fee, set by the protocol and burned, and the priority tip, paid to the validator. The base fee rises or falls by up to 12.5% per block, depending on whether the previous block was above or below the target size. A simple ETH transfer uses 21,000 gas. A contract call uses more, depending on the code.</p>
@@ -75,7 +75,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <h3>2. Have the wallet operator pay the gas</h3>
 <p>In the optional-custody model, if the holder requests custody, the PSAV administers that wallet and can pay the gas of the operations it sends. If the holder self-custodies, the holder pays the gas of the private wallet.</p>
 <p>This does not remove the fee. It changes who pays it. The project notes already described this path for a custodial product: the Ethereum spike remains, and the operator can set a ceiling and queue work.</p>
-<p>Limit: paying gas for a custodial wallet is an operating cost of the custodian. It does not authorize moving the token outside the permitted addresses. Category 4, in the hypothetical scenario, covers custody or administration for another person. Self-custody, where the user keeps exclusive control, falls outside that category and remains an option for the holder.</p>
+<p>Limit: paying gas for a custodial wallet is an operating cost of the custodian. It does not authorize moving the token outside the permitted addresses. Category 4 covers custody or administration for another person. Self-custody, where the user keeps exclusive control, falls outside that category and remains an option for the holder.</p>
 <h3>3. Batch calls into one transaction</h3>
 <p>ethereum.org states that every transaction pays an intrinsic cost of 21,000 gas before the code runs. Sending ten operations separately pays that cost ten times. Batching several calls into one transaction pays that cost once and leaves the rest of the gas to execution.</p>
 <p>Public basis:</p>
@@ -208,6 +208,6 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <li><a href="../es/implementacion.html">Implementación en castellano</a></li>
 <li><a href="../README.html">Bilingual index</a></li>
 </ul></main>
-  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 se muestra solo como escenario hipotético.</footer>
+  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización.</footer>
 </body>
 </html>

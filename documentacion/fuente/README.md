@@ -16,7 +16,7 @@ Diseño alternativo de Fractional como marca de tokenización RWA. Esta carpeta 
 | Custodia optativa | [es/custodia-optativa.md](es/custodia-optativa.md) | [en/optional-custody.md](en/optional-custody.md) |
 | Brisas de Mar Azul | [es/brisas-de-mar-azul.md](es/brisas-de-mar-azul.md) | [en/brisas-de-mar-azul.md](en/brisas-de-mar-azul.md) |
 | Finca María Cristina | [es/finca-maria-cristina.md](es/finca-maria-cristina.md) | [en/finca-maria-cristina.md](en/finca-maria-cristina.md) |
-| Escenario hipotético PSAV categoría 4 | [es/escenario-psav-categoria-4.md](es/escenario-psav-categoria-4.md) | [en/hypothetical-psav-category-4.md](en/hypothetical-psav-category-4.md) |
+| Categoría 4 PSAV | [es/psav-categoria-4.md](es/psav-categoria-4.md) | [en/psav-category-4.md](en/psav-category-4.md) |
 | Implementación | [es/implementacion.md](es/implementacion.md) | [en/implementation.md](en/implementation.md) |
 
 La versión en inglés cubre los mismos temas que la versión en castellano. Cada página enlaza a su equivalente en el otro idioma.

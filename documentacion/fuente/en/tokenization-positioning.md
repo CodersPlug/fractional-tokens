@@ -18,7 +18,7 @@ The property and the stay are the real-world asset. The token represents that as
 ## What this positioning does not claim
 
 - It does not present Fractional as a CNV-authorized issuer.
-- It does not present a PSAV registration as fact. The category 4 scenario is [marked as hypothetical](hypothetical-psav-category-4.md).
+- It does not present a PSAV registration as fact. The scope of category 4 is in [PSAV category 4](psav-category-4.md).
 - It does not publish a price, a number of fractions, or a single number of weeks.
 - It does not promise rent.
 - It does not make a public offering.

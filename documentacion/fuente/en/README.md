@@ -4,7 +4,7 @@
 
 Documentation for the alternative design of Fractional Consulting Group as a tokenization brand for real-world assets (RWA). Base date: 24 December 2026 (America/Buenos_Aires).
 
-This documentation describes a design. It is not an offering, a registration, or an authorization. PSAV category 4 registration appears only as a **hypothetical scenario**.
+This documentation describes a design. It is not an offering, a registration, or an authorization. This documentation does not publish a PSAV registry number.
 
 ## Contents
 
@@ -14,7 +14,7 @@ This documentation describes a design. It is not an offering, a registration, or
 4. [Optional custody](optional-custody.md) — a new section: third-party custody only if requested, otherwise a private wallet.
 5. [Brisas de Mar Azul](brisas-de-mar-azul.md) — the first product, as described on the original site.
 6. [Finca María Cristina](finca-maria-cristina.md) — the route 215 property in Partido de Brandsen.
-7. [Hypothetical PSAV category 4 scenario](hypothetical-psav-category-4.md) — marked as hypothetical, with no registry number.
+7. [PSAV category 4](psav-category-4.md) — scope of category 4, with no registry number.
 8. [Implementation](implementation.md) — one network, Ethereum; transaction records on Ethereum; gas mitigation; Kiro to write and manage the contract code.
 
 ## Design variants

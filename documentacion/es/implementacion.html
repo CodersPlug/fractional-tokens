@@ -31,7 +31,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
     <div><strong>Fractional · documentación</strong></div>
     <div class="langs"><a href="../index.html">Índice bilingüe</a> · <a href="../en/implementation.html">English</a> · <a href="../index.html">Sitio / Site</a></div>
   </header>
-  <nav class="side"><div><a href="README.html">Portada</a></div><div><a href="analisis-sitio-original.html">Análisis del sitio original</a></div><div><a href="decisiones-de-diseno.html">Decisiones de diseño</a></div><div><a href="posicionamiento-tokenizacion.html">Posicionamiento de tokenización</a></div><div><a href="custodia-optativa.html">Custodia optativa</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="escenario-psav-categoria-4.html">Escenario hipotético PSAV categoría 4</a></div><div><a href="implementacion.html">Implementación</a></div></nav>
+  <nav class="side"><div><a href="README.html">Portada</a></div><div><a href="analisis-sitio-original.html">Análisis del sitio original</a></div><div><a href="decisiones-de-diseno.html">Decisiones de diseño</a></div><div><a href="posicionamiento-tokenizacion.html">Posicionamiento de tokenización</a></div><div><a href="custodia-optativa.html">Custodia optativa</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="psav-categoria-4.html">Categoría 4 PSAV</a></div><div><a href="implementacion.html">Implementación</a></div></nav>
   <main><h1>Implementación</h1>
 <p><strong>Idioma:</strong> <a href="implementacion.html">Castellano</a> · <a href="../en/implementation.html">English</a> · <a href="README.html">Portada</a> · <a href="../README.html">Índice bilingüe</a></p>
 <p><strong>Fecha:</strong> 24 de diciembre de 2026 (America/Buenos_Aires).<br />
@@ -59,7 +59,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <p>Avalanche no forma parte de la red de trabajo de este diseño.</p>
 <h2>Registro de transacciones en Ethereum</h2>
 <p>El registro canónico de una transferencia es la transacción incluida en un bloque de Ethereum. El explorador público de esa red muestra el hash, el bloque, el emisor, el destinatario y el resultado. Ese asiento es el registro de la transacción.</p>
-<p>El documento de emisión, si el instrumento entra al Título XXII, declara la red. El Capítulo III, artículo 16, pide al PSAV de categoría 4 declarar las redes usadas para la custodia y las direcciones operativas, y publicar la prueba de reservas. En este diseño esa red es Ethereum. La inscripción PSAV de Fractional sigue siendo un <strong>escenario hipotético</strong>: no fue verificada, no se atribuye como hecho a Fractional Consulting Group S.R.L. y no hay número de registro. Ver <a href="escenario-psav-categoria-4.html">escenario hipotético PSAV categoría 4</a>.</p>
+<p>El documento de emisión, si el instrumento entra al Título XXII, declara la red. El Capítulo III, artículo 16, pide al PSAV de categoría 4 declarar las redes usadas para la custodia y las direcciones operativas, y publicar la prueba de reservas. En este diseño esa red es Ethereum. Esta documentación no publica un número de registro PSAV. Ver <a href="psav-categoria-4.html">Categoría 4 PSAV</a>.</p>
 <p>Si el titular pide custodia de terceros, la dirección custodiada está en Ethereum. Si el titular se lleva el token a su billetera privada, el saldo sigue en el contrato de Ethereum. Ver <a href="custodia-optativa.html">custodia optativa</a>.</p>
 <h2>Por qué el gas de Ethereum puede subir</h2>
 <p>ethereum.org describe el gas como la unidad que mide el trabajo de cómputo de una transacción. La comisión es el gas usado multiplicado por el precio por unidad. Ese precio tiene dos partes: la tarifa base, que fija el protocolo y se quema, y la propina de prioridad, que va al validador. La tarifa base sube o baja hasta un 12,5 % por bloque según el bloque anterior haya quedado por encima o por debajo del tamaño objetivo. Una transferencia simple de ETH usa 21.000 unidades de gas. Una llamada a un contrato usa más, según el código.</p>
@@ -75,7 +75,7 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <h3>2. Que el gas lo pague quien opera las billeteras</h3>
 <p>En el modelo de custodia optativa, si el titular pide custodia, el PSAV administra esa billetera y puede pagar el gas de las operaciones que envía. Si el titular autocustodia, paga el gas de su propia billetera.</p>
 <p>Esto no elimina la comisión. Cambia quién la paga. Las notas del proyecto ya describieron este camino para un producto custodial: el pico de Ethereum sigue existiendo, y el operador puede fijar un techo y encolar.</p>
-<p>Límite: pagar el gas de una billetera custodial es un costo operativo del custodio. No autoriza a mover el token fuera de las direcciones admitidas. La categoría 4, en el escenario hipotético, alcanza la custodia o administración para otra persona. La autocustodia, en la que el usuario conserva el control exclusivo, queda fuera de esa categoría y sigue siendo una opción del titular.</p>
+<p>Límite: pagar el gas de una billetera custodial es un costo operativo del custodio. No autoriza a mover el token fuera de las direcciones admitidas. La categoría 4 alcanza la custodia o administración para otra persona. La autocustodia, en la que el usuario conserva el control exclusivo, queda fuera de esa categoría y sigue siendo una opción del titular.</p>
 <h3>3. Agrupar llamadas en una sola transacción</h3>
 <p>ethereum.org indica que toda transacción paga un costo intrínseco de 21.000 de gas antes de ejecutar el código. Enviar diez operaciones por separado paga ese costo diez veces. Agrupar varias llamadas en una transacción paga ese costo una vez y deja el resto del gas en la ejecución.</p>
 <p>Fundamento público:</p>
@@ -208,6 +208,6 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <li><a href="../en/implementation.html">Implementation in English</a></li>
 <li><a href="../README.html">Índice bilingüe</a></li>
 </ul></main>
-  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 se muestra solo como escenario hipotético.</footer>
+  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización.</footer>
 </body>
 </html>

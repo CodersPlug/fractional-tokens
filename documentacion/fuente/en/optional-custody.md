@@ -15,13 +15,13 @@ There are two paths. The holder chooses.
 
 The same choice applies to the tokens of Brisas de Mar Azul and of Finca María Cristina.
 
-## Category 4, in the hypothetical scenario
+## Category 4
 
 PSAV category 4 is described as custody or administration, as a business and for another person, of virtual assets or of the keys that control them. The rule excludes from that category a service in which the user keeps exclusive control.
 
 That exclusion describes the scope of the category. It does not remove self-custody from the holder’s options. If the holder keeps exclusive control, that service falls outside category 4, and the holder can still take the token to a private wallet.
 
-Fractional’s registration in that category is a [hypothetical scenario](hypothetical-psav-category-4.md): it was not verified, it is not attributed as fact to Fractional Consulting Group S.R.L., and there is no registry number.
+Category 4 is described in [PSAV category 4](psav-category-4.md). This documentation does not publish a registry number.
 
 ## Network
 
@@ -29,5 +29,5 @@ If third-party custody applies, the custodied address is on Ethereum. If the hol
 
 ## Navigation
 
-- [Hypothetical PSAV category 4 scenario](hypothetical-psav-category-4.md)
+- [PSAV category 4](psav-category-4.md)
 - [Custodia optativa](../es/custodia-optativa.md)

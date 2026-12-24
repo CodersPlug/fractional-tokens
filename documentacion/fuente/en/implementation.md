@@ -38,7 +38,7 @@ Avalanche is not part of this design’s working network.
 
 The canonical record of a transfer is the transaction included in an Ethereum block. The public explorer for that network shows the hash, the block, the sender, the recipient, and the result. That entry is the transaction record.
 
-If the instrument falls under Título XXII, the offering document declares the network. Capítulo III, article 16, requires a category 4 PSAV to declare the networks used for custody and the operating addresses, and to publish a proof of reserves. In this design that network is Ethereum. Fractional’s PSAV registration remains a **hypothetical scenario**: it was not verified, it is not attributed as fact to Fractional Consulting Group S.R.L., and there is no registry number. See [hypothetical PSAV category 4 scenario](hypothetical-psav-category-4.md).
+If the instrument falls under Título XXII, the offering document declares the network. Capítulo III, article 16, requires a category 4 PSAV to declare the networks used for custody and the operating addresses, and to publish a proof of reserves. In this design that network is Ethereum. This documentation does not publish a PSAV registry number. See [PSAV category 4](psav-category-4.md).
 
 If the holder requests third-party custody, the custodied address is on Ethereum. If the holder takes the token to a private wallet, the balance remains on the Ethereum contract. See [optional custody](optional-custody.md).
 
@@ -70,7 +70,7 @@ In the optional-custody model, if the holder requests custody, the PSAV administ
 
 This does not remove the fee. It changes who pays it. The project notes already described this path for a custodial product: the Ethereum spike remains, and the operator can set a ceiling and queue work.
 
-Limit: paying gas for a custodial wallet is an operating cost of the custodian. It does not authorize moving the token outside the permitted addresses. Category 4, in the hypothetical scenario, covers custody or administration for another person. Self-custody, where the user keeps exclusive control, falls outside that category and remains an option for the holder.
+Limit: paying gas for a custodial wallet is an operating cost of the custodian. It does not authorize moving the token outside the permitted addresses. Category 4 covers custody or administration for another person. Self-custody, where the user keeps exclusive control, falls outside that category and remains an option for the holder.
 
 ### 3. Batch calls into one transaction
 

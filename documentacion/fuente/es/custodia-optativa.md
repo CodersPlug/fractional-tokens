@@ -15,13 +15,13 @@ Hay dos caminos. El titular elige.
 
 La misma elección vale para los tokens de Brisas de Mar Azul y de Finca María Cristina.
 
-## Categoría 4, en el escenario hipotético
+## Categoría 4
 
 La categoría 4 del registro PSAV se describe como custodia o administración, como negocio y para otra persona, de activos virtuales o de las llaves que permiten controlarlos. La norma excluye de esa categoría el servicio en el que el usuario conserva el control exclusivo.
 
 Esa exclusión describe el alcance de la categoría. No saca la autocustodia de las opciones del titular. Si el titular conserva el control exclusivo, ese servicio queda fuera de la categoría 4, y el titular igual puede llevarse el token a su billetera.
 
-La inscripción de Fractional en esa categoría es un [escenario hipotético](escenario-psav-categoria-4.md): no fue verificada, no se atribuye como hecho a Fractional Consulting Group S.R.L. y no hay número de registro.
+La categoría 4 se describe en [Categoría 4 PSAV](psav-categoria-4.md). Esta documentación no publica un número de registro.
 
 ## Red
 
@@ -29,5 +29,5 @@ Si hay custodia de terceros, la dirección custodiada está en Ethereum. Si hay 
 
 ## Navegación
 
-- [Escenario hipotético PSAV categoría 4](escenario-psav-categoria-4.md)
+- [Categoría 4 PSAV](psav-categoria-4.md)
 - [Optional custody](../en/optional-custody.md)

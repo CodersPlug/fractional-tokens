@@ -34,7 +34,7 @@ El diseño:
 - presenta token de título y token de uso;
 - crea una sección de custodia, porque el sitio original no informa custodia;
 - deja la custodia de terceros como optativa y la billetera privada como alternativa;
-- marca la inscripción PSAV de categoría 4 como escenario hipotético, sin número de registro.
+- describe la categoría 4 de PSAV, sin publicar un número de registro.
 
 El copy no publica precio, no fija una cantidad de fracciones y no elige un único número de semanas. El sitio original usa «semanas», «un mes al año» y, en 2019, «4 semanas», sin atar esas cifras a estos complejos. El diseño no promete renta, no formula una oferta pública y no afirma afiliación a RCI ni a Interval. No presenta a Fractional como emisor autorizado por la CNV.
 
