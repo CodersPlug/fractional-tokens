@@ -34,7 +34,7 @@ The design:
 - presents a title token and a use token;
 - creates a custody section, because the original site has no custody information;
 - keeps third-party custody optional and the private wallet as the alternative;
-- marks PSAV category 4 registration as a hypothetical scenario, with no registry number.
+- describes PSAV category 4, without publishing a registry number.
 
 The copy does not publish a price, does not set a number of fractions, and does not choose a single number of weeks. The original site uses “semanas”, “un mes al año”, and, in 2019, “4 semanas”, without tying those figures to these complexes. The design does not promise rent, does not make a public offering, and does not claim RCI or Interval affiliation. It does not present Fractional as a CNV-authorized issuer.
 

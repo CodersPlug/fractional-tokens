@@ -18,7 +18,7 @@ El inmueble y la estadía son el activo del mundo real. El token lo representa.
 ## Qué no afirma este posicionamiento
 
 - No presenta a Fractional como emisor autorizado por la CNV.
-- No presenta una inscripción PSAV como hecho. El escenario de categoría 4 está [marcado como hipotético](escenario-psav-categoria-4.md).
+- No presenta una inscripción PSAV como hecho. El alcance de la categoría 4 está en [Categoría 4 PSAV](psav-categoria-4.md).
 - No publica precio, cantidad de fracciones ni un número único de semanas.
 - No promete renta.
 - No formula una oferta pública.

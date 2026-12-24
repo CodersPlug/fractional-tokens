@@ -11,7 +11,7 @@
 * [Custodia optativa](es/custodia-optativa.md)
 * [Brisas de Mar Azul](es/brisas-de-mar-azul.md)
 * [Finca María Cristina](es/finca-maria-cristina.md)
-* [Escenario hipotético PSAV categoría 4](es/escenario-psav-categoria-4.md)
+* [Categoría 4 PSAV](es/psav-categoria-4.md)
 * [Implementación](es/implementacion.md)
 
 ## English
@@ -23,5 +23,5 @@
 * [Optional custody](en/optional-custody.md)
 * [Brisas de Mar Azul](en/brisas-de-mar-azul.md)
 * [Finca María Cristina](en/finca-maria-cristina.md)
-* [Hypothetical PSAV category 4 scenario](en/hypothetical-psav-category-4.md)
+* [PSAV category 4](en/psav-category-4.md)
 * [Implementation](en/implementation.md)

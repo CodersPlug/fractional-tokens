@@ -38,7 +38,7 @@ Avalanche no forma parte de la red de trabajo de este diseño.
 
 El registro canónico de una transferencia es la transacción incluida en un bloque de Ethereum. El explorador público de esa red muestra el hash, el bloque, el emisor, el destinatario y el resultado. Ese asiento es el registro de la transacción.
 
-El documento de emisión, si el instrumento entra al Título XXII, declara la red. El Capítulo III, artículo 16, pide al PSAV de categoría 4 declarar las redes usadas para la custodia y las direcciones operativas, y publicar la prueba de reservas. En este diseño esa red es Ethereum. La inscripción PSAV de Fractional sigue siendo un **escenario hipotético**: no fue verificada, no se atribuye como hecho a Fractional Consulting Group S.R.L. y no hay número de registro. Ver [escenario hipotético PSAV categoría 4](escenario-psav-categoria-4.md).
+El documento de emisión, si el instrumento entra al Título XXII, declara la red. El Capítulo III, artículo 16, pide al PSAV de categoría 4 declarar las redes usadas para la custodia y las direcciones operativas, y publicar la prueba de reservas. En este diseño esa red es Ethereum. Esta documentación no publica un número de registro PSAV. Ver [Categoría 4 PSAV](psav-categoria-4.md).
 
 Si el titular pide custodia de terceros, la dirección custodiada está en Ethereum. Si el titular se lleva el token a su billetera privada, el saldo sigue en el contrato de Ethereum. Ver [custodia optativa](custodia-optativa.md).
 
@@ -70,7 +70,7 @@ En el modelo de custodia optativa, si el titular pide custodia, el PSAV administ
 
 Esto no elimina la comisión. Cambia quién la paga. Las notas del proyecto ya describieron este camino para un producto custodial: el pico de Ethereum sigue existiendo, y el operador puede fijar un techo y encolar.
 
-Límite: pagar el gas de una billetera custodial es un costo operativo del custodio. No autoriza a mover el token fuera de las direcciones admitidas. La categoría 4, en el escenario hipotético, alcanza la custodia o administración para otra persona. La autocustodia, en la que el usuario conserva el control exclusivo, queda fuera de esa categoría y sigue siendo una opción del titular.
+Límite: pagar el gas de una billetera custodial es un costo operativo del custodio. No autoriza a mover el token fuera de las direcciones admitidas. La categoría 4 alcanza la custodia o administración para otra persona. La autocustodia, en la que el usuario conserva el control exclusivo, queda fuera de esa categoría y sigue siendo una opción del titular.
 
 ### 3. Agrupar llamadas en una sola transacción
 
