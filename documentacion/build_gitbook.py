@@ -106,7 +106,7 @@ def language_sidebar(lang: str, current: str) -> str:
     ]
     for _group, label, href in items:
         target = md_to_html_href(href)
-        current_attr = ' aria-current="page"' if Path(target).name == current else ""
+        current_attr = ' aria-current="page"' if target == current else ""
         links.append(
             f'<a href="{html.escape(target)}"{current_attr}>{html.escape(label)}</a>'
         )
