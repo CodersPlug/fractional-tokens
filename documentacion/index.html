@@ -4,43 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Documentación · Fractional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <style>
-:root { --bordo:#7a0d44; --text:#222; --muted:#555; --bg:#f7f4f2; }
-* { box-sizing: border-box; }
-body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--text); background:#fff; line-height:1.55; }
-header { background:var(--bordo); color:#fff; padding:16px 20px; }
-header a { color:#fff; }
-header .langs a { margin-right:12px; }
-main { max-width:860px; margin:0 auto; padding:24px 20px 48px; }
-nav.side { background:var(--bg); padding:16px 20px; }
-nav.side a { color:var(--bordo); }
-h1,h2,h3 { color:var(--bordo); }
-table { border-collapse: collapse; width:100%; margin:16px 0; }
-th, td { border:1px solid #ddd; padding:8px; text-align:left; vertical-align:top; }
-code { background:#f3f3f3; padding:1px 4px; }
-pre { background:#f3f3f3; padding:12px; overflow:auto; }
-blockquote { border-left:4px solid var(--bordo); margin:16px 0; padding:8px 16px; background:#faf6f8; }
-footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:860px; margin:0 auto; }
-</style>
+  <link rel="stylesheet" href="assets/gitbook.css">
 </head>
 <body>
-  <header>
-    <div><strong>Fractional · documentación bilingüe</strong></div>
-    <div class="langs"><a href="es/README.html">Castellano</a> · <a href="en/README.html">English</a> · <a href="../index.html">Sitio / Site</a></div>
-  </header>
-  <main>
-    <h1>Documentación · Documentation</h1>
-    <p>Diseño alternativo de Fractional como marca de tokenización RWA. Esta publicación no está en gitbook.com: no hay una cuenta ni una API de GitBook conectada. El texto fuente está en <a href="fuente/README.md">fuente/</a>.</p>
-    <p>La implementación usa una sola red, Ethereum. La custodia de terceros es optativa y la autocustodia es la alternativa. Kiro es la herramienta con la que el equipo escribe y gestiona el código de los contratos. La auditoría, la verificación y el red teaming son procesos aparte.</p>
-    <h2>Castellano</h2>
-    <ul>
-      <li><a href="es/README.html">Portada</a></li><li><a href="es/analisis-sitio-original.html">Análisis del sitio original</a></li><li><a href="es/decisiones-de-diseno.html">Decisiones de diseño</a></li><li><a href="es/posicionamiento-tokenizacion.html">Posicionamiento de tokenización</a></li><li><a href="es/custodia-optativa.html">Custodia optativa</a></li><li><a href="es/brisas-de-mar-azul.html">Brisas de Mar Azul</a></li><li><a href="es/finca-maria-cristina.html">Finca María Cristina</a></li><li><a href="es/psav-categoria-4.html">Categoría 4 PSAV</a></li><li><a href="es/implementacion.html">Implementación</a></li>
-    </ul>
-    <h2>English</h2>
-    <ul>
-      <li><a href="en/README.html">Home</a></li><li><a href="en/original-site-analysis.html">Original site analysis</a></li><li><a href="en/design-decisions.html">Design decisions</a></li><li><a href="en/tokenization-positioning.html">Tokenization positioning</a></li><li><a href="en/optional-custody.html">Optional custody</a></li><li><a href="en/brisas-de-mar-azul.html">Brisas de Mar Azul</a></li><li><a href="en/finca-maria-cristina.html">Finca María Cristina</a></li><li><a href="en/psav-category-4.html">PSAV category 4</a></li><li><a href="en/implementation.html">Implementation</a></li>
-    </ul>
-  </main>
+  <button class="menu-btn" type="button">Menú</button>
+  <div class="book">
+    <aside class="sidebar">
+      <h1>GitBook</h1>
+      <p class="langs"><a href="../index.html">Sitio / Site</a></p>
+      <div class="group">Idiomas · Languages</div>
+      <nav>
+      <a href="es/README.html">Castellano</a>
+      <a href="en/README.html">English</a>
+      </nav>
+      <nav><a href="README.html">Inicio · castellano e inglés</a></nav>
+      <div class="group">Castellano</div>
+      <nav><a href="es/README.html">Portada</a><a href="es/analisis-sitio-original.html">Análisis del sitio original</a><a href="es/decisiones-de-diseno.html">Decisiones de diseño</a><a href="es/posicionamiento-tokenizacion.html">Posicionamiento de tokenización</a><a href="es/custodia-optativa.html">Custodia optativa</a><a href="es/brisas-de-mar-azul.html">Brisas de Mar Azul</a><a href="es/finca-maria-cristina.html">Finca María Cristina</a><a href="es/psav-categoria-4.html">Categoría 4 PSAV</a><a href="es/implementacion.html">Implementación</a></nav>
+      <div class="group">English</div>
+      <nav><a href="en/README.html">Home</a><a href="en/original-site-analysis.html">Original site analysis</a><a href="en/design-decisions.html">Design decisions</a><a href="en/tokenization-positioning.html">Tokenization positioning</a><a href="en/optional-custody.html">Optional custody</a><a href="en/brisas-de-mar-azul.html">Brisas de Mar Azul</a><a href="en/finca-maria-cristina.html">Finca María Cristina</a><a href="en/psav-category-4.html">PSAV category 4</a><a href="en/implementation.html">Implementation</a></nav>
+    </aside>
+    <article class="content">
+      <h1>Fractional · documentación GitBook</h1>
+<p>Documentación bilingüe del diseño de tokenización RWA. Está alojada en este repositorio y se publica con GitHub Pages. No usa una cuenta de gitbook.com.</p>
+<ul>
+<li><a href="es/README.html">Castellano</a></li>
+<li><a href="en/README.html">English</a></li>
+</ul>
+<h2>Índice · Index</h2>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Castellano</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inicio</td>
+<td><a href="es/README.html">Portada</a></td>
+<td><a href="en/README.html">Home</a></td>
+</tr>
+<tr>
+<td>Análisis del sitio original</td>
+<td><a href="es/analisis-sitio-original.html">Análisis del sitio original</a></td>
+<td><a href="en/original-site-analysis.html">Original site analysis</a></td>
+</tr>
+<tr>
+<td>Decisiones de diseño</td>
+<td><a href="es/decisiones-de-diseno.html">Decisiones de diseño</a></td>
+<td><a href="en/design-decisions.html">Design decisions</a></td>
+</tr>
+<tr>
+<td>Posicionamiento de tokenización</td>
+<td><a href="es/posicionamiento-tokenizacion.html">Posicionamiento de tokenización</a></td>
+<td><a href="en/tokenization-positioning.html">Tokenization positioning</a></td>
+</tr>
+<tr>
+<td>Custodia optativa</td>
+<td><a href="es/custodia-optativa.html">Custodia optativa</a></td>
+<td><a href="en/optional-custody.html">Optional custody</a></td>
+</tr>
+<tr>
+<td>Brisas de Mar Azul</td>
+<td><a href="es/brisas-de-mar-azul.html">Brisas de Mar Azul</a></td>
+<td><a href="en/brisas-de-mar-azul.html">Brisas de Mar Azul</a></td>
+</tr>
+<tr>
+<td>Finca María Cristina</td>
+<td><a href="es/finca-maria-cristina.html">Finca María Cristina</a></td>
+<td><a href="en/finca-maria-cristina.html">Finca María Cristina</a></td>
+</tr>
+<tr>
+<td>Categoría 4 PSAV</td>
+<td><a href="es/psav-categoria-4.html">Categoría 4 PSAV</a></td>
+<td><a href="en/psav-category-4.html">PSAV category 4</a></td>
+</tr>
+<tr>
+<td>Implementación</td>
+<td><a href="es/implementacion.html">Implementación</a></td>
+<td><a href="en/implementation.html">Implementation</a></td>
+</tr>
+</tbody>
+</table>
+<p>La implementación usa una sola red, Ethereum, y registra las transacciones en Ethereum. La custodia de terceros es optativa y la autocustodia es la alternativa. Kiro es la herramienta con la que el equipo escribe y gestiona el código de los contratos. La auditoría, la verificación y el red teaming son procesos aparte.</p>
+      
+    </article>
+  </div>
+  <script src="assets/gitbook.js"></script>
 </body>
 </html>

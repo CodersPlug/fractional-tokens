@@ -3,36 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>design-decisions · Fractional</title>
+  <title>Design decisions · Fractional</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <style>
-:root { --bordo:#7a0d44; --text:#222; --muted:#555; --bg:#f7f4f2; }
-* { box-sizing: border-box; }
-body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--text); background:#fff; line-height:1.55; }
-header { background:var(--bordo); color:#fff; padding:16px 20px; }
-header a { color:#fff; }
-header .langs a { margin-right:12px; }
-main { max-width:860px; margin:0 auto; padding:24px 20px 48px; }
-nav.side { background:var(--bg); padding:16px 20px; }
-nav.side a { color:var(--bordo); }
-h1,h2,h3 { color:var(--bordo); }
-table { border-collapse: collapse; width:100%; margin:16px 0; }
-th, td { border:1px solid #ddd; padding:8px; text-align:left; vertical-align:top; }
-code { background:#f3f3f3; padding:1px 4px; }
-pre { background:#f3f3f3; padding:12px; overflow:auto; }
-blockquote { border-left:4px solid var(--bordo); margin:16px 0; padding:8px 16px; background:#faf6f8; }
-footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:860px; margin:0 auto; }
-</style>
+  <link rel="stylesheet" href="../assets/gitbook.css">
 </head>
 <body>
-  <header>
-    <div><strong>Fractional · documentación</strong></div>
-    <div class="langs"><a href="../index.html">Bilingual index</a> · <a href="../es/decisiones-de-diseno.html">Castellano</a> · <a href="../index.html">Sitio / Site</a></div>
-  </header>
-  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="psav-category-4.html">PSAV category 4</a></div><div><a href="implementation.html">Implementation</a></div></nav>
-  <main><h1>Design decisions</h1>
+  <button class="menu-btn" type="button">Menú</button>
+  <div class="book">
+    <aside class="sidebar">
+      <h1>Documentation</h1>
+      <p class="langs"><a href="../index.html">Index</a> · <a href="../es/README.html">Castellano</a> · <a href="../../index.html">Site</a></p>
+      <nav>
+      <a href="README.html">Home</a>
+      <a href="original-site-analysis.html">Original site analysis</a>
+      <a href="design-decisions.html" aria-current="page">Design decisions</a>
+      <a href="tokenization-positioning.html">Tokenization positioning</a>
+      <a href="optional-custody.html">Optional custody</a>
+      <a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a>
+      <a href="finca-maria-cristina.html">Finca María Cristina</a>
+      <a href="psav-category-4.html">PSAV category 4</a>
+      <a href="implementation.html">Implementation</a>
+      <a href="../es/README.html">Castellano</a>
+      <a href="../README.html">Bilingual index</a>
+      </nav>
+    </aside>
+    <article class="content">
+      <h1>Design decisions</h1>
 <p><strong>Language:</strong> <a href="design-decisions.html">English</a> · <a href="../es/decisiones-de-diseno.html">Castellano</a> · <a href="README.html">Home</a> · <a href="../README.html">Bilingual index</a></p>
 <h2>What this design is for</h2>
 <p>To present Fractional as a tokenization brand and token operator for real-world assets (RWA), with two products: Brisas de Mar Azul and the route 215 property in Partido de Brandsen.</p>
@@ -121,7 +119,10 @@ footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:8
 <ul>
 <li><a href="original-site-analysis.html">Original site analysis</a></li>
 <li><a href="../es/decisiones-de-diseno.html">Decisiones de diseño</a></li>
-</ul></main>
-  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización.</footer>
+</ul>
+      <div class="pager"><a href="original-site-analysis.html">← Original site analysis</a><a href="tokenization-positioning.html">Tokenization positioning →</a></div>
+    </article>
+  </div>
+  <script src="../assets/gitbook.js"></script>
 </body>
 </html>

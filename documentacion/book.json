@@ -1,0 +1,11 @@
+{
+  "title": "Fractional · documentación",
+  "description": "Documentación bilingüe del diseño de tokenización RWA. Publicada en GitHub Pages, sin cuenta de gitbook.com.",
+  "language": "es",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md",
+    "languages": "LANGS.md"
+  }
+}
