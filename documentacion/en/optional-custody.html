@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>optional-custody · Fractional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root { --bordo:#7a0d44; --text:#222; --muted:#555; --bg:#f7f4f2; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--text); background:#fff; line-height:1.55; }
+header { background:var(--bordo); color:#fff; padding:16px 20px; }
+header a { color:#fff; }
+header .langs a { margin-right:12px; }
+main { max-width:860px; margin:0 auto; padding:24px 20px 48px; }
+nav.side { background:var(--bg); padding:16px 20px; }
+nav.side a { color:var(--bordo); }
+h1,h2,h3 { color:var(--bordo); }
+table { border-collapse: collapse; width:100%; margin:16px 0; }
+th, td { border:1px solid #ddd; padding:8px; text-align:left; vertical-align:top; }
+code { background:#f3f3f3; padding:1px 4px; }
+pre { background:#f3f3f3; padding:12px; overflow:auto; }
+blockquote { border-left:4px solid var(--bordo); margin:16px 0; padding:8px 16px; background:#faf6f8; }
+footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:860px; margin:0 auto; }
+</style>
+</head>
+<body>
+  <header>
+    <div><strong>Fractional · documentación</strong></div>
+    <div class="langs"><a href="../index.html">Bilingual index</a> · <a href="../es/custodia-optativa.html">Castellano</a> · <a href="../index.html">Sitio / Site</a></div>
+  </header>
+  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="hypothetical-psav-category-4.html">Hypothetical PSAV category 4 scenario</a></div><div><a href="implementation.html">Implementation</a></div></nav>
+  <main><h1>Optional custody</h1>
+<p><strong>Language:</strong> <a href="optional-custody.html">English</a> · <a href="../es/custodia-optativa.html">Castellano</a> · <a href="README.html">Home</a> · <a href="../README.html">Bilingual index</a></p>
+<h2>Why this section is new</h2>
+<p>The original site has no information about custody of virtual assets. This section was written from scratch for the tokenization design.</p>
+<h2>Model</h2>
+<p>There are two paths. The holder chooses.</p>
+<ol>
+<li><strong>Third-party custody, optional.</strong> It is provided only if the user requests it. The custodian holds or administers the token, or the keys that control it, on behalf of that person.</li>
+<li><strong>Self-custody.</strong> If the user does not request custody, the user takes the token to a private wallet and keeps the keys.</li>
+</ol>
+<p>The same choice applies to the tokens of Brisas de Mar Azul and of Finca María Cristina.</p>
+<h2>Category 4, in the hypothetical scenario</h2>
+<p>PSAV category 4 is described as custody or administration, as a business and for another person, of virtual assets or of the keys that control them. The rule excludes from that category a service in which the user keeps exclusive control.</p>
+<p>That exclusion describes the scope of the category. It does not remove self-custody from the holder’s options. If the holder keeps exclusive control, that service falls outside category 4, and the holder can still take the token to a private wallet.</p>
+<p>Fractional’s registration in that category is a <a href="hypothetical-psav-category-4.html">hypothetical scenario</a>: it was not verified, it is not attributed as fact to Fractional Consulting Group S.R.L., and there is no registry number.</p>
+<h2>Network</h2>
+<p>If third-party custody applies, the custodied address is on Ethereum. If the holder self-custodies, the balance remains on the Ethereum contract. See <a href="implementation.html">Implementation</a>.</p>
+<h2>Navigation</h2>
+<ul>
+<li><a href="hypothetical-psav-category-4.html">Hypothetical PSAV category 4 scenario</a></li>
+<li><a href="../es/custodia-optativa.html">Custodia optativa</a></li>
+</ul></main>
+  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 se muestra solo como escenario hipotético.</footer>
+</body>
+</html>

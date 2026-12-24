@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>design-decisions · Fractional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root { --bordo:#7a0d44; --text:#222; --muted:#555; --bg:#f7f4f2; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--text); background:#fff; line-height:1.55; }
+header { background:var(--bordo); color:#fff; padding:16px 20px; }
+header a { color:#fff; }
+header .langs a { margin-right:12px; }
+main { max-width:860px; margin:0 auto; padding:24px 20px 48px; }
+nav.side { background:var(--bg); padding:16px 20px; }
+nav.side a { color:var(--bordo); }
+h1,h2,h3 { color:var(--bordo); }
+table { border-collapse: collapse; width:100%; margin:16px 0; }
+th, td { border:1px solid #ddd; padding:8px; text-align:left; vertical-align:top; }
+code { background:#f3f3f3; padding:1px 4px; }
+pre { background:#f3f3f3; padding:12px; overflow:auto; }
+blockquote { border-left:4px solid var(--bordo); margin:16px 0; padding:8px 16px; background:#faf6f8; }
+footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:860px; margin:0 auto; }
+</style>
+</head>
+<body>
+  <header>
+    <div><strong>Fractional · documentación</strong></div>
+    <div class="langs"><a href="../index.html">Bilingual index</a> · <a href="../es/decisiones-de-diseno.html">Castellano</a> · <a href="../index.html">Sitio / Site</a></div>
+  </header>
+  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="hypothetical-psav-category-4.html">Hypothetical PSAV category 4 scenario</a></div><div><a href="implementation.html">Implementation</a></div></nav>
+  <main><h1>Design decisions</h1>
+<p><strong>Language:</strong> <a href="design-decisions.html">English</a> · <a href="../es/decisiones-de-diseno.html">Castellano</a> · <a href="README.html">Home</a> · <a href="../README.html">Bilingual index</a></p>
+<h2>What this design is for</h2>
+<p>To present Fractional as a tokenization brand and token operator for real-world assets (RWA), with two products: Brisas de Mar Azul and the route 215 property in Partido de Brandsen.</p>
+<p>The request used the labels “RCA” and “RCBA”. Those labels are not terms in the project sources. The term the notes use is <strong>RWA</strong>.</p>
+<h2>Names</h2>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Name in the design</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mar Azul</td>
+<td>Brisas de Mar Azul</td>
+<td>The name used by the original site.</td>
+</tr>
+<tr>
+<td>Brandsen</td>
+<td>Finca María Cristina</td>
+<td>The name used by the original site listing. Another paragraph writes Fincas Maria Cristina.</td>
+</tr>
+<tr>
+<td>Brandsen</td>
+<td>Requested label: Brisas de Branson</td>
+<td>Shown only as the name the user requested. The original site does not use it. No development in another locality is invented.</td>
+</tr>
+<tr>
+<td>Partido</td>
+<td>Brandsen</td>
+<td>Spelling of the partido.</td>
+</tr>
+</tbody>
+</table>
+<p>Casa Haras del Sur and Casa Campos de Roca II stay outside this product.</p>
+<h2>What was kept from the original site</h2>
+<ul>
+<li>Logo, Poppins, burgundy <code>#7a0d44</code>, text <code>#222</code>, white header, and photos published on fractional.com.ar.</li>
+<li>Published contact details.</li>
+<li>Listing facts: six aparts, distances, 55 hectares, chacra and loft names, 99 km.</li>
+</ul>
+<p>The figures “+20”, “+5000”, “20”, and “10” stay in the classic variant because the original homepage publishes them.</p>
+<h2>What the copy changed</h2>
+<p>The design:</p>
+<ul>
+<li>presents a title token and a use token;</li>
+<li>creates a custody section, because the original site has no custody information;</li>
+<li>keeps third-party custody optional and the private wallet as the alternative;</li>
+<li>marks PSAV category 4 registration as a hypothetical scenario, with no registry number.</li>
+</ul>
+<p>The copy does not publish a price, does not set a number of fractions, and does not choose a single number of weeks. The original site uses “semanas”, “un mes al año”, and, in 2019, “4 semanas”, without tying those figures to these complexes. The design does not promise rent, does not make a public offering, and does not claim RCI or Interval affiliation. It does not present Fractional as a CNV-authorized issuer.</p>
+<h2>Variants</h2>
+<p>There are three navigable variants. Each has a home page, Brisas de Mar Azul, Finca María Cristina, tokens, custody, and contact.</p>
+<table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>Folder</th>
+<th>Criterion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classic</td>
+<td><code>/cursor/stores/self/docs/fractional-tokens/variante-clasico/</code></td>
+<td>Carousel, figures, and photo cards, closest to the original homepage.</td>
+</tr>
+<tr>
+<td>Editorial</td>
+<td><code>/cursor/stores/self/docs/fractional-tokens/variante-editorial/</code></td>
+<td>Split homepage and product bands.</td>
+</tr>
+<tr>
+<td>Cards</td>
+<td><code>/cursor/stores/self/docs/fractional-tokens/variante-fichas/</code></td>
+<td>Stacked listing cards.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommended variant:</strong> <code>variante-clasico</code>, because it keeps the carousel, figures, header, and cards of the original site. It is the folder ready to publish, with static HTML and relative paths. This documentation does not publish it.</p>
+<h2>Implementation</h2>
+<p>The working network and the transaction record stay on Ethereum. Detail is in <a href="implementation.html">Implementation</a>.</p>
+<h2>Navigation</h2>
+<ul>
+<li><a href="original-site-analysis.html">Original site analysis</a></li>
+<li><a href="../es/decisiones-de-diseno.html">Decisiones de diseño</a></li>
+</ul></main>
+  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 se muestra solo como escenario hipotético.</footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>implementation · Fractional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+:root { --bordo:#7a0d44; --text:#222; --muted:#555; --bg:#f7f4f2; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--text); background:#fff; line-height:1.55; }
+header { background:var(--bordo); color:#fff; padding:16px 20px; }
+header a { color:#fff; }
+header .langs a { margin-right:12px; }
+main { max-width:860px; margin:0 auto; padding:24px 20px 48px; }
+nav.side { background:var(--bg); padding:16px 20px; }
+nav.side a { color:var(--bordo); }
+h1,h2,h3 { color:var(--bordo); }
+table { border-collapse: collapse; width:100%; margin:16px 0; }
+th, td { border:1px solid #ddd; padding:8px; text-align:left; vertical-align:top; }
+code { background:#f3f3f3; padding:1px 4px; }
+pre { background:#f3f3f3; padding:12px; overflow:auto; }
+blockquote { border-left:4px solid var(--bordo); margin:16px 0; padding:8px 16px; background:#faf6f8; }
+footer { color:var(--muted); font-size:14px; padding:16px 20px 32px; max-width:860px; margin:0 auto; }
+</style>
+</head>
+<body>
+  <header>
+    <div><strong>Fractional · documentación</strong></div>
+    <div class="langs"><a href="../index.html">Bilingual index</a> · <a href="../es/implementacion.html">Castellano</a> · <a href="../index.html">Sitio / Site</a></div>
+  </header>
+  <nav class="side"><div><a href="README.html">Home</a></div><div><a href="original-site-analysis.html">Original site analysis</a></div><div><a href="design-decisions.html">Design decisions</a></div><div><a href="tokenization-positioning.html">Tokenization positioning</a></div><div><a href="optional-custody.html">Optional custody</a></div><div><a href="brisas-de-mar-azul.html">Brisas de Mar Azul</a></div><div><a href="finca-maria-cristina.html">Finca María Cristina</a></div><div><a href="hypothetical-psav-category-4.html">Hypothetical PSAV category 4 scenario</a></div><div><a href="implementation.html">Implementation</a></div></nav>
+  <main><h1>Implementation</h1>
+<p><strong>Language:</strong> <a href="implementation.html">English</a> · <a href="../es/implementacion.html">Castellano</a> · <a href="README.html">Home</a> · <a href="../README.html">Bilingual index</a></p>
+<p><strong>Date:</strong> 24 December 2026 (America/Buenos_Aires).<br />
+<strong>Limit:</strong> this page describes the corrected implementation request. It is not a legal opinion, a CNV authorization, or a gas quote. Explorer readings change. No figure on this page is a measured cost of a transfer of this design’s token.</p>
+<h2>Corrected request</h2>
+<p>The implementation request now stands as follows:</p>
+<ol>
+<li>The working network is <strong>Ethereum</strong>. Avalanche is set aside as the primary blockchain.</li>
+<li>Transaction records stay on <strong>Ethereum</strong>.</li>
+<li>High gas fees are mitigated with mechanisms that operate on that network, within the applicable rules.</li>
+<li>The team uses <strong>Kiro</strong> to write and manage the smart-contract code. Audit, verification, and red teaming are planned as separate processes inside that workflow.</li>
+</ol>
+<p>Earlier project notes already recommended Ethereum mainnet and a single token registry:</p>
+<ul>
+<li><code>/cursor/stores/self/docs/documento-final-sidechain-mainnet.md</code></li>
+<li><code>/cursor/stores/self/docs/anclaje-l2-mainnet-rwa.md</code></li>
+<li><code>/cursor/stores/self/docs/cadena-rwa-wallets-custodiales.md</code></li>
+</ul>
+<p>The correction matches that network recommendation: one chain, Ethereum, and each permitted transfer recorded on that same chain.</p>
+<h2>One network: Ethereum</h2>
+<p>The title token and the use token for Brisas de Mar Azul and Finca María Cristina live on Ethereum. The contract that records holders is the contract on that network. Each permitted transfer is recorded on Ethereum.</p>
+<p>Ethereum is a public EVM network. ERC-3643, the Final standard that the project notes use as the reference for a permissioned token, runs on Ethereum, and the official production factory lists that network. Argentine rules do not require ERC-3643. They require a suitable standard and contracts that block transfers that are not permitted.</p>
+<p>Título XXII, article 12, item d), requires a statement of whether the network is public, private, or permissioned. This design declares Ethereum as a public network. Article 9 refers to technological neutrality. The rules cited by the notes do not name a specific chain.</p>
+<p>One consultation that the notes already left open remains open: whether a public network, with a permissioned token and circulation only among the designated PSAVs, is a decentralized protocol within the meaning of article 5, item f). This page does not close that consultation and does not attribute an authorization to the CNV.</p>
+<p>Avalanche is not part of this design’s working network.</p>
+<h2>Transaction records on Ethereum</h2>
+<p>The canonical record of a transfer is the transaction included in an Ethereum block. The public explorer for that network shows the hash, the block, the sender, the recipient, and the result. That entry is the transaction record.</p>
+<p>If the instrument falls under Título XXII, the offering document declares the network. Capítulo III, article 16, requires a category 4 PSAV to declare the networks used for custody and the operating addresses, and to publish a proof of reserves. In this design that network is Ethereum. Fractional’s PSAV registration remains a <strong>hypothetical scenario</strong>: it was not verified, it is not attributed as fact to Fractional Consulting Group S.R.L., and there is no registry number. See <a href="hypothetical-psav-category-4.html">hypothetical PSAV category 4 scenario</a>.</p>
+<p>If the holder requests third-party custody, the custodied address is on Ethereum. If the holder takes the token to a private wallet, the balance remains on the Ethereum contract. See <a href="optional-custody.html">optional custody</a>.</p>
+<h2>Why Ethereum gas can rise</h2>
+<p>ethereum.org describes gas as the unit that measures the computational work of a transaction. The fee is gas used multiplied by the price per unit. That price has two parts: the base fee, set by the protocol and burned, and the priority tip, paid to the validator. The base fee rises or falls by up to 12.5% per block, depending on whether the previous block was above or below the target size. A simple ETH transfer uses 21,000 gas. A contract call uses more, depending on the code.</p>
+<p>Fees rise when demand rises: users offer a higher tip to enter the next block, and complex contracts consume more gas.</p>
+<p>Etherscan reading on 24/12/2026, during this documentation: standard fee 0.097 gwei; the standard action was shown at USD 0.003; an example swap at USD 0.054; a bridge at USD 0.017. Etherscan left the refresh time blank. The last block shown was 26,700,076. Those actions are not a transfer of this design’s token. The cost of that transfer depends on the compliance contract and was not measured here.</p>
+<p>Project notes, on the morning of the same day, read Ethereum’s standard action between USD 0.003 and USD 0.005. Those readings also change.</p>
+<h2>Options for mitigating high gas on Ethereum</h2>
+<p>Each option states what it does, the public basis for it, and the regulatory limit that applies. None of these options is a CNV authorization.</p>
+<h3>1. Stay on the same network and choose the moment</h3>
+<p>The basis is the base-fee mechanism described by ethereum.org: the price per gas changes from block to block. An operation that can wait is sent when the base fee and the tip are lower. The operator sets <code>maxFeePerGas</code>, the ceiling it is willing to pay. If the ceiling is below the base fee, the transaction is not included. If the ceiling is higher, the difference is refunded.</p>
+<p>For a product of stays and infrequent transfers, queueing work that is not urgent reduces gas paid without changing networks. The record stays on Ethereum.</p>
+<p>Limit: delaying a transfer cannot be used to leave a balance outside the record that the PSAV must keep. Título XXII, article 5, item e), requires synchronization among the platforms of the intervening PSAVs. The queue is a delay in sending. The entry, when it happens, is the Ethereum transaction.</p>
+<h3>2. Have the wallet operator pay the gas</h3>
+<p>In the optional-custody model, if the holder requests custody, the PSAV administers that wallet and can pay the gas of the operations it sends. If the holder self-custodies, the holder pays the gas of the private wallet.</p>
+<p>This does not remove the fee. It changes who pays it. The project notes already described this path for a custodial product: the Ethereum spike remains, and the operator can set a ceiling and queue work.</p>
+<p>Limit: paying gas for a custodial wallet is an operating cost of the custodian. It does not authorize moving the token outside the permitted addresses. Category 4, in the hypothetical scenario, covers custody or administration for another person. Self-custody, where the user keeps exclusive control, falls outside that category and remains an option for the holder.</p>
+<h3>3. Batch calls into one transaction</h3>
+<p>ethereum.org states that every transaction pays an intrinsic cost of 21,000 gas before the code runs. Sending ten operations separately pays that cost ten times. Batching several calls into one transaction pays that cost once and leaves the rest of the gas to execution.</p>
+<p>Public basis:</p>
+<ul>
+<li>ethereum.org presents <a href="https://ethereum.org/developers/tools/multicall3/">Multicall3</a> as the canonical contract for batching many reads or writes into a single transaction.</li>
+<li>OpenZeppelin documents a <code>Multicall</code> contract that batches calls into one transaction.</li>
+<li>ERC-4337 lets a contract account execute several calls inside one <code>UserOperation</code>.</li>
+</ul>
+<p>Limit for this token: the token contract must still check each transfer. Batching cannot skip identity, the list of permitted addresses, or a pause. Article 5, item f), requires contracts that block transfers that are not permitted. A generic batcher does not replace that check. If the batcher receives the token, that movement must stay inside the perimeter of the designated PSAVs. The notes recommend that the value not leave that perimeter.</p>
+<p>The Multicall3 repository warns that write use is unaudited by that project and that the contract should not be approved to spend tokens. A deployment of this design would need to audit the batcher it uses. That audit is not done in this documentation.</p>
+<h3>4. Meta-transactions: ERC-2771</h3>
+<p><a href="https://eips.ethereum.org/EIPS/eip-2771">ERC-2771</a>, which the project notes record as Final, defines a recipient contract that accepts a call forwarded by a trusted forwarder. The signer authorizes. A relayer pays the gas.</p>
+<p>The standard warns that a malicious forwarder can forge the sender. The recipient contract must check that it trusts the forwarder. Changing the forwarder list must be restricted. The standard recommends that the list be immutable, or that only the contract owner can change it.</p>
+<p>In this design, ERC-2771 can let the operator pay the gas of an authorized operation. The gas is still paid to Ethereum. The transfer record remains the Ethereum transaction.</p>
+<p>Limit: the relayer and the forwarder cannot become recipients of the value. The token transfer still follows the contract rules and the PSAV perimeter. A forwarder that is not part of this design does not receive the token.</p>
+<h3>5. Contract accounts and a paymaster: ERC-4337</h3>
+<p><a href="https://eips.ethereum.org/EIPS/eip-4337">ERC-4337</a> defines a <code>UserOperation</code> and a paymaster: the contract that pays the transaction instead of the sender. The deposit that covers that gas is ether. A bundler batches several <code>UserOperation</code> objects into one <code>handleOps</code> call. The network gas is still paid.</p>
+<p>This can relieve the holder of the fee when the operator sponsors it, and it can batch operations. It does not by itself lower Ethereum’s gas price.</p>
+<p>Limit: the paymaster pays ether. It does not receive the title token or the use token. If the contract account is the holder’s wallet or the PSAV’s wallet, that address must be able to appear in the token’s identity registry and, if third-party custody applies, in the wallet diagram required by article 16. A contract account does not replace identification of the holder.</p>
+<h3>6. Less work inside the contract</h3>
+<p>ethereum.org shows that writing a new storage slot costs far more than working in memory or on the stack: the documentation example assigns 22,100 gas to an <code>SSTORE</code> of a new slot. A contract that writes less, reuses storage, and avoids unnecessary external calls consumes less gas on each transfer.</p>
+<p>ERC-3643 checks identity and compliance rules before each transfer. That check is part of the control required by Título XXII. Making the contract cheaper cannot remove that check. The cost of a transfer of this design was not measured in this documentation.</p>
+<h3>7. Ethereum layer 2 networks, documented and not adopted</h3>
+<p>ethereum.org presents layer 2 as the main initiative for lowering gas costs. A rollup executes transactions off layer 1 and posts the data to Ethereum, in <code>calldata</code> or in blobs. Optimistic rollups batch transactions and use a challenge period. Zero-knowledge rollups batch transactions and publish a validity proof. In both cases the user pays a layer 2 fee, and the rollup pays Ethereum for posting the data.</p>
+<p>That mechanism exists and lowers fees by spreading Ethereum’s cost across many rollup transactions. It also changes the network where the balance is executed and recorded: the token contract would live on the layer 2, and Ethereum would receive the rollup’s data or proof.</p>
+<p>The correction to this request sets <strong>one network: Ethereum</strong>, and keeps transaction records on Ethereum. Layer 2 is therefore documented as a technical fee-mitigation option and <strong>is not adopted</strong> in this design. Moving the token to a layer 2 would leave the transfer record on another network.</p>
+<p>The project notes added, for Arbitrum, Base, and OP Mainnet, that Chainlink asks readers of Data Feeds to check a sequencer uptime feed. That dependency does not appear on Ethereum mainnet. The CNV, in the texts reviewed by those notes, did not publish an authorization or a prohibition of a layer 2 by that name. Silence is not authorization. This design does not use that path.</p>
+<h3>8. Watch the price and set a ceiling</h3>
+<p>ethereum.org points to public estimators, including the Etherscan gas tracker, for checking the price before sending. The operator can read the base fee, set <code>maxFeePerGas</code>, and withhold the send if the cost ceiling for that operation is exceeded. The ceiling is an operating rule. It does not change the network or the record.</p>
+<h2>What fee mitigation does not include</h2>
+<p>These steps are not used to lower gas:</p>
+<ul>
+<li>Moving the token out of the Ethereum contract to a bridge, a decentralized exchange, or a protocol that provides virtual-asset services. Article 5, item f), prohibits transferring or trading the digitally represented security outside the intervening PSAVs and to or within those protocols.</li>
+<li>Skipping the check on each transfer in order to save gas.</li>
+<li>Presenting today’s gas reading as a fixed cost or as the cost of this token.</li>
+<li>Attributing to the CNV an authorization of a network, a layer 2, a batcher, a relayer, or a paymaster. That authorization is not in the sources of this documentation.</li>
+</ul>
+<h2>Kiro for the contract code</h2>
+<p>Kiro, written K-I-R-O, is the platform the team uses to develop the smart-contract code. The team writes and manages that code in Kiro. Audit, verification, and red teaming are planned as separate processes inside that same workflow.</p>
+<h3>What Kiro publishes about its platform</h3>
+<p>The official documentation, <a href="https://kiro.dev/docs/">kiro.dev/docs</a>, presents Kiro as an AI-powered development environment for building software from prototype to production. One agent engine powers the IDE, the VS Code extension, the CLI, the web app, and mobile. Project configuration lives in <code>.kiro/</code>.</p>
+<p>The homepage, <a href="https://kiro.dev/">kiro.dev</a>, says Kiro is an agentic AI engineering system, available as an IDE, CLI, web interface, mobile apps, and Kiro Crew. It also says Kiro is built and run by AWS, with SSO, governance, compliance, and IP indemnity with model exclusions.</p>
+<h3>Development capabilities the documentation publishes</h3>
+<table>
+<thead>
+<tr>
+<th>Published capability</th>
+<th>Use while developing the contracts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Specs</td>
+<td>Requirements, design, and tasks. It generates <code>requirements.md</code> or <code>bugfix.md</code>, <code>design.md</code>, and <code>tasks.md</code>.</td>
+</tr>
+<tr>
+<td>Chat</td>
+<td>The team writes and corrects code with the project context.</td>
+</tr>
+<tr>
+<td>Steering</td>
+<td>Project conventions in <code>.kiro/steering/</code>, for example the rules of this design.</td>
+</tr>
+<tr>
+<td>Hooks</td>
+<td>Triggers that run a prompt or a command on a work event.</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>Connection to external tools and data.</td>
+</tr>
+<tr>
+<td>CLI and CI</td>
+<td>The CLI has headless mode and CI integration.</td>
+</tr>
+<tr>
+<td>Web</td>
+<td>Sessions that plan, implement, and open pull requests.</td>
+</tr>
+<tr>
+<td>Permissions, checkpoints, Kiroignore</td>
+<td>Control of what the agent may do, undo of changes, and keeping secrets out of its reach.</td>
+</tr>
+</tbody>
+</table>
+<h3>Separate processes inside the workflow</h3>
+<p>Inside the Kiro workflow, the team plans three processes apart from the act of writing the code:</p>
+<ol>
+<li><strong>Verification.</strong> Check that the contract meets the spec requirements: transfers only among permitted addresses, pause, and the record on Ethereum.</li>
+<li><strong>Audit.</strong> Review of the contract code as an audit process, with its own scope and its own report.</li>
+<li><strong>Red teaming.</strong> A planned attack exercise on the contracts and on the custody flow, as a process distinct from development.</li>
+</ol>
+<p>Kiro is the tool where the team writes, versions, and tracks the code. Those three processes are organized as their own stages of the workflow.</p>
+<h2>Sources</h2>
+<p>Request and project notes:</p>
+<ul>
+<li><code>/cursor/stores/self/docs/documento-final-sidechain-mainnet.md</code></li>
+<li><code>/cursor/stores/self/docs/anclaje-l2-mainnet-rwa.md</code></li>
+<li><code>/cursor/stores/self/docs/cadena-rwa-wallets-custodiales.md</code></li>
+<li><code>/cursor/stores/self/docs/registro-psav-cnv.md</code></li>
+</ul>
+<p>Rules cited through those notes:</p>
+<ul>
+<li>Título XXII: https://www.argentina.gob.ar/normativa/recurso/219405/texact-TituloXXII-CapI/htm</li>
+<li>Capítulo III: https://servicios.infoleg.gob.ar/infolegInternet/anexos/215000-219999/219405/texact-TituloXIV-CapIII.htm</li>
+</ul>
+<p>Gas, batching, and accounts:</p>
+<ul>
+<li>https://ethereum.org/developers/docs/gas/</li>
+<li>https://ethereum.org/developers/tools/multicall3/</li>
+<li>https://ethereum.org/developers/docs/scaling/optimistic-rollups/</li>
+<li>https://ethereum.org/developers/docs/scaling/zk-rollups/</li>
+<li>https://ethereum.org/layer-2/learn/</li>
+<li>https://eips.ethereum.org/EIPS/eip-2771</li>
+<li>https://eips.ethereum.org/EIPS/eip-4337</li>
+<li>https://etherscan.io/gastracker</li>
+<li>https://docs.erc3643.org/erc-3643/smart-contracts-library/tokens-factory/official-factories-and-gateways</li>
+</ul>
+<p>Kiro:</p>
+<ul>
+<li>https://kiro.dev/</li>
+<li>https://kiro.dev/docs/</li>
+<li>https://kiro.dev/docs/specs/</li>
+<li>https://kiro.dev/docs/steering/</li>
+<li>https://kiro.dev/docs/hooks/</li>
+</ul>
+<h2>Navigation</h2>
+<ul>
+<li><a href="README.html">English home</a></li>
+<li><a href="../es/implementacion.html">Implementación en castellano</a></li>
+<li><a href="../README.html">Bilingual index</a></li>
+</ul></main>
+  <footer>Diseño alternativo. No es una oferta, ni una inscripción, ni una autorización. La inscripción PSAV de categoría 4 se muestra solo como escenario hipotético.</footer>
+</body>
+</html>
