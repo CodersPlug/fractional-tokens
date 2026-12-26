@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototipo · Permuta de noches | Fractional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-fractional.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="banner" role="status">Prototipo · no es una oferta. Datos de demostración. Sin precios, sin mercado, sin RCI ni Interval.</div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#/" id="logo-link">
+        <img src="assets/logo-fractional.png" alt="Fractional Consulting Group">
+      </a>
+      <p class="product-name">Permuta de noches</p>
+      <nav class="nav" id="main-nav" hidden>
+        <a href="#/club" data-nav="club">Mis noches</a>
+        <a href="#/proponer" data-nav="proponer">Proponer intercambio</a>
+        <a href="#/tablero" data-nav="tablero">Tablero del club</a>
+        <a href="#/reservar" data-nav="reservar">Usar / Reservar</a>
+        <a href="#/supuestos" data-nav="supuestos">Supuestos</a>
+      </nav>
+      <div class="session" id="session-box" hidden>
+        <span id="session-label"></span>
+        <button type="button" class="linkish" id="logout-btn">Salir</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="wrap page"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Fractional Consulting Group</strong> · prototipo interno de permuta vacacional</p>
+      <p class="legal">Esto es un prototipo clickable. No es una oferta de valores, no promete renta y no está integrado con RCI ni con Interval International. El inventario de Brisas de Mar Azul y Finca María Cristina es dato de prototipo. No es una opinión legal.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
