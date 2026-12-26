@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototipo de préstamo colateralizado | no es una oferta</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23b6509e'/><text x='16' y='22' text-anchor='middle' font-size='18' fill='white' font-family='sans-serif'>P</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="banner" role="status">prototipo, no es una oferta</div>
+  <header class="top">
+    <a class="brand" href="#/panel">
+      <span class="brand-mark">P</span>
+      <span>
+        <strong>Préstamo colateralizado</strong>
+        <small>Prototipo de interacción · modelo visual Aave</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Pantallas del prototipo">
+      <a href="#/panel" data-nav="panel">Panel</a>
+      <a href="#/mercados" data-nav="mercados">Mercados</a>
+      <a href="#/suministrar" data-nav="suministrar">Suministrar</a>
+      <a href="#/pedir" data-nav="pedir">Pedir</a>
+      <a href="#/reembolsar" data-nav="reembolsar">Reembolsar</a>
+      <a href="#/retirar" data-nav="retirar">Retirar</a>
+      <a href="#/riesgo" data-nav="riesgo">Riesgo</a>
+      <a href="#/supuestos" data-nav="supuestos">Supuestos</a>
+    </nav>
+    <button class="ghost" type="button" id="reset-btn">Reiniciar prototipo</button>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="foot">
+    <p>prototipo, no es una oferta. Los números, parámetros y pantallas son supuestos de demostración.</p>
+    <p>No presenta tasas reales ni promociona rendimiento.</p>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
